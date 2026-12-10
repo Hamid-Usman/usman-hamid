@@ -182,7 +182,7 @@ export default function Home() {
               </a>
 
               <a
-                href="/files/Usman Abdulhamid.docx"
+                href="/files/Usman Abdulhamid.pdf"
                 download
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-secondary hover:bg-surface border border-border hover:border-primary/60 text-white font-semibold text-sm sm:text-base transition-all duration-300"
               >
@@ -330,7 +330,7 @@ export default function Home() {
               category="Distributed Systems"
               project="Hecates-engine"
               description="Data sync distributed system and infrastructure designed for resilient state propagation, caching, and high-throughput coordination."
-              stack={["Next.js", "NestJS", "Docker", "Redis"]}
+              stack={["Next.js", "Go", "NestJS", "Docker", "Redis"]}
               site="https://hecate-six.vercel.app/"
               delay={0.1}
             />

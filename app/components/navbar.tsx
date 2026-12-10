@@ -92,7 +92,7 @@ export function Navbar() {
 
         <div className="hidden md:flex items-center gap-3">
           <a
-            href="/files/Usman Abdulhamid.docx"
+            href="/files/Usman Abdulhamid.pdf"
             download
             className="text-sm font-semibold px-4 py-2 rounded-lg border border-primary/50 text-white hover:bg-primary hover:border-primary transition-all duration-300"
           >
@@ -140,7 +140,7 @@ export function Navbar() {
               })}
               <li className="pt-2">
                 <a
-                  href="/files/Usman Abdulhamid.docx"
+                  href="/files/Usman Abdulhamid.pdf"
                   download
                   onClick={() => setMenuOpen(false)}
                   className="block w-full text-center px-4 py-3 rounded-xl bg-primary text-white font-semibold hover:bg-primary-deep transition-colors"
